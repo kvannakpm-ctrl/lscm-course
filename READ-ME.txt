@@ -1,0 +1,9 @@
+LSCM course - student website
+
+This folder is a complete website. Put ALL the files on a web host that uses https.
+Students open the link in a browser, or install it on a phone or computer.
+
+- It holds the 12 readings, the homework and case instructions, and the 12 Google Forms links.
+- It holds no quiz questions, answers, exam paper, student names or marks.
+- Marking, registration and the gradebook stay in your Claude app.
+- To change the course name, lecturer or start date, ask Claude to build the folder again.
